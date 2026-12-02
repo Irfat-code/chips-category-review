@@ -1,0 +1,21 @@
+body { margin: 0; background: #f7f7f5; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #191919; }
+.page { max-width: 1280px; margin: 0 auto; padding: 24px 24px 40px; }
+.header h1 { font-size: 26px; margin: 0 0 4px; }
+.header p { margin: 0 0 18px; color: #666; font-size: 14px; }
+.filters { display: grid; grid-template-columns: 1.1fr 1.4fr 1.4fr 1.2fr; gap: 14px; margin-bottom: 18px; }
+.filters label { display: block; font-size: 12px; font-weight: 600; color: #666; margin-bottom: 4px; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 18px; }
+.kpi, .card { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; }
+.kpi { padding: 14px 16px; }
+.kpi-label { font-size: 12px; color: #666; font-weight: 600; }
+.kpi-value { font-size: 26px; font-weight: 700; margin-top: 4px; }
+.kpi-note { font-size: 11px; color: #9a9a9a; min-height: 14px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.grid.wide { grid-template-columns: 1fr; }
+.grid.three { grid-template-columns: 1fr 1fr 1fr; }
+.card { padding: 8px 12px 4px; }
+.card-note { font-size: 12px; color: #666; margin: 0 6px 10px; }
+footer { margin-top: 18px; font-size: 12px; color: #9a9a9a; }
+@media (max-width: 900px) {
+  .filters, .kpis, .grid, .grid.three { grid-template-columns: 1fr; }
+}

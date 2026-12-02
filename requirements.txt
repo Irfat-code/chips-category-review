@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+dash>=2.16
+plotly>=5.18
+jupyter

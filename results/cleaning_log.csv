@@ -1,0 +1,6 @@
+step,rows removed,sales removed ($),why
+Raw file,0,0.0,"264,836 rows, 01 Jul 2018 to 30 Jun 2019"
+Exact duplicate rows,1,6.0,"Same date, store, card, transaction, product, qty and sales"
+Salsa dips,15166,113330.6,"Dips, not chips (7 products)"
+Bulk buyer,2,1300.0,"One card bought 200 packs twice ($650 each): a commercial purchase, not a shopper"
+Clean file,0,0.0,"249,667 rows, 107 products, 20 brands"
