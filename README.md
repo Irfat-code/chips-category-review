@@ -57,6 +57,14 @@ The project itself was also cleaned up: one notebook instead of three, no hard-c
 
 An interactive Dash app with date, store group, brand and pack-size filters. It shows KPI cards, daily sales with the single-pack weeks marked, basket size, the store distribution, customer segments, brands and pack sizes.
 
+![Dashboard: filters, KPI cards and daily sales with the two single-pack weeks shaded](dashboard/screenshots/01_overview.png)
+
+![Dashboard: packs bought per purchase, and full-year stores by annual sales](dashboard/screenshots/02_baskets_and_stores.png)
+
+![Dashboard: sales by customer segment, top brands and pack size](dashboard/screenshots/03_segments_brands_packs.png)
+
+To run it locally:
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate            # Windows  (macOS/Linux: source .venv/bin/activate)
@@ -82,6 +90,7 @@ chips-category-review/
 │   └── charts.py               # Matplotlib charts for the notebook and README
 ├── dashboard/
 │   ├── app.py                  # Dash app
+│   ├── screenshots/            # dashboard screenshots
 │   └── assets/style.css
 ├── scripts/
 │   └── run_analysis.py         # regenerates figures/ and results/
